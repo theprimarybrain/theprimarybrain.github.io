@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Edusaic Email Sign Up
+title: Welcome!
 ---
-I am so glad you are here! I create activities for toddlers to first grade, so feel free to sign up and download all the activities that will be helpful for you!
+I am so glad you are here! I create activities for toddlers to first grade, so feel free to sign up and download all the activities that will help you!
 
 ## Phonics Readers for K-1
 <div id="fd-form-6696daed83b08a8b67b3d7b9"></div>
